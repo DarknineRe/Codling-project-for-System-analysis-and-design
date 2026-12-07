@@ -1,0 +1,86 @@
+% =====================================================================
+%  รายงานเวิร์กช็อป 2 — โครงงาน Codling
+%  สาขาวิชาวิทยาการคอมพิวเตอร์ วิทยาลัยการคอมพิวเตอร์ มหาวิทยาลัยขอนแก่น
+%
+%  Compile บน Overleaf: Menu > Settings > Compiler = XeLaTeX
+% =====================================================================
+\documentclass[progress1]{cskkuproject}
+
+% ---------------------------------------------------------------------
+% 1) ข้อมูลโครงงาน
+% ---------------------------------------------------------------------
+\projectCode{Codling}
+\doctype{รายงานเวิร์กช็อป 2: การวิเคราะห์ความต้องการและกระแสข้อมูล}
+\titleTH{Codling: เว็บแอปพลิเคชันฝึกเรียนรู้ภาษาโปรแกรม\\สำหรับผู้เริ่มต้นด้วยโมเดลภาษา}
+\titleEN{Codling: A Language-Model-Assisted Web Application\\for Beginner Programming Practice}
+
+% สมาชิกกลุ่มทั้ง 4 คน (ปรับคำนำหน้าชื่อได้ตามจริง)
+\firstStudentID{673380282-8}
+\firstStudentPrefixTH{นาย}
+\firstStudentNameTH{ปุณยวีร์ แทนคำ}
+\firstStudentPrefixEN{Mr.}
+\firstStudentNameEN{Punyawee Thankham}
+
+\secondStudentID{673380277-1}
+\secondStudentPrefixTH{นาย}
+\secondStudentNameTH{ปริญญ์นกร อยู่แท้กูล}
+\secondStudentPrefixEN{Mr.}
+\secondStudentNameEN{Prinnakorn Yoothaekul}
+
+\thirdStudentID{673380283-6}
+\thirdStudentPrefixTH{นาย}
+\thirdStudentNameTH{พงศพัศ เลบ้านแท่น}
+\thirdStudentPrefixEN{Mr.}
+\thirdStudentNameEN{Pongsapat Lebantan}
+
+\fourthStudentID{673380264-0}
+\fourthStudentPrefixTH{นาย}
+\fourthStudentNameTH{ชนิณทร์ ใจช่วง}
+\fourthStudentPrefixEN{Mr.}
+\fourthStudentNameEN{Chanin Jaichuang}
+
+% อาจารย์ผู้สอน
+\advisorTH{รศ.ดร.ชานนท์ เดชสุภา}
+\advisorEN{Assoc. Prof. Chanon Dechsupa, Ph.D.}
+
+% รายวิชาและภาคการศึกษา
+\courseCode{CP352204}
+\courseName{การวิเคราะห์และออกแบบระบบ (System Analysis and Design)}
+\semester{2}
+\academicYearTH{2569}
+\submitMonthTH{ธันวาคม}
+\submitYearTH{2569}
+
+\keywordsTH{การฝึกเขียนโปรแกรม, โมเดลภาษา, ส่วนติดต่อผู้ใช้, การจัดการโทเค็น, แผนภาพกระแสข้อมูล}
+\keywordsEN{Programming Practice, Language Model, User Interface, Token Optimization, Data Flow Diagram}
+
+\addbibresource{references.bib}
+
+\begin{document}
+
+% ---------------------------------------------------------------------
+% 2) ปกนอก และสารบัญ (เลขหน้า ก ข ค ...)
+% ---------------------------------------------------------------------
+\makecover
+\frontmatter
+\makecontents
+
+% ---------------------------------------------------------------------
+% 3) เนื้อหารายงานเวิร์กช็อป 2 (4 ส่วนหลัก)
+% ---------------------------------------------------------------------
+\mainmatter
+
+% บทที่ 1: ส่วนที่ 1 (บทนำฉบับปรับปรุง), ส่วนที่ 2 (วัตถุประสงค์), และขอบเขตของระบบ
+\chapter{\chapteronetitle}
+\input{chapters/chapter1}
+
+% บทที่ 2: ส่วนที่ 3 (ข้อกำหนดเชิงหน้าที่และไม่ใช่เชิงหน้าที่) และส่วนที่ 4 (การไหลของข้อมูลและกระบวนการ)
+\chapter{ข้อกำหนดของระบบและการไหลของข้อมูลและกระบวนการ}
+\input{chapters/chapter4}
+
+% ---------------------------------------------------------------------
+% 4) เอกสารอ้างอิง
+% ---------------------------------------------------------------------
+\printreferences
+
+\end{document}
